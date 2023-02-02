@@ -1,8 +1,8 @@
 Welcome to the "Adam's Fin Farmer Bot" wiki!
 
 **Release Log**
-* 01-31-2023 Added ability to Lunar Tokens
-* 02-01-2023 Pickup only black and white dyes instead all kind of dyes
+* 2023-01-31 Added ability to Lunar Tokens
+* 2023-02-02 Pickup only black and white dyes instead all kind of dyes
 
 
 **Planned Features**
